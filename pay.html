@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head Section -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Break down your salary with the payment calculator"
+    />
+
+    <link rel="stylesheet" href="./styles/common-styles.css" />
+    <link rel="stylesheet" href="./styles/calculator-styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@500;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Pay-Calculator</title>
+  </head>
+  <!-- Body -->
+  <body>
+    <!-- Header & nav bar -->
+    <header id="header">
+      <div class="nav-bar">
+        <div id="logo">
+          <img
+            class="logo-icon"
+            src="./styles/images/suitcase.png"
+            alt="suitcase icon"
+          />
+          <h1 class="logo-text">Job Search</h1>
+        </div>
+
+        <div class="burger-bar">
+          <button class="burger-bar-menu-button">
+            <img
+              src="./styles/images/menu.png"
+              alt="menu button"
+              class="burger-bar-menu-icon"
+            />
+          </button>
+        </div>
+      </div>
+
+      <nav id="nav-bar">
+        <a class="nav-bar-item link-text" href="./index.html">Home</a>
+        <a class="nav-bar-item link-text" href="./vacancy.html">Vacancies</a>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+      <!-- payment calculator form section -->
+      <section id="calculator-section">
+        <div class="calculator-section-text">
+          <h2>Payment Calculator</h2>
+          <p>
+            Our payment calculator will show you a broken down version of your
+            salary by hour, week, month and year.
+          </p>
+        </div>
+        <!-- form section -->
+        <form id="pay-calculator-form" method="post">
+          <fieldset class="pay-calculator-form-fieldset">
+            <legend>Payment Calculator</legend>
+            <div class="user-input-group input-control-container">
+              <label for="job-title">Title:</label>
+              <input
+                class="form-control input-control"
+                type="text"
+                name="job-title"
+                id="job-title"
+              />
+            </div>
+
+            <div class="user-input-group">
+              <label for="wage-amount">Salary:</label>
+              <input
+                class="form-control"
+                type="number"
+                name="wage-amount"
+                id="wage-amount"
+              />
+            </div>
+            <div class="user-input-group">
+              <label for="occurence">Occurs:</label>
+              <select class="form-control" name="occurence" id="occurence">
+                <option value="Yearly">Yearly</option>
+                <option value="Monthly">Monthly</option>
+                <option value="Weekly">Weekly</option>
+                <option value="Hourly">Hourly</option>
+              </select>
+            </div>
+
+            <div class="user-input-group input-control-container">
+              <label for="weekly-hours">Hours:</label>
+              <input
+                class="form-control input-control-hours"
+                type="number"
+                name="weekly-hours"
+                id="weekly-hours"
+              />
+            </div>
+
+            <input class="button link-text" type="submit" value="Calculate" />
+          </fieldset>
+          <p class="error-message"></p>
+        </form>
+      </section>
+      <!-- form results -->
+      <section id="results-section">
+        <div class="results-section">
+          <h2>Results</h2>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer id="footer">
+      <p class="footer-text">Job Search Ltd.</p>
+    </footer>
+    <script src="./js/pay-calculator.js"></script>
+    <script src="./js/nav-bar.js"></script>
+  </body>
+</html>

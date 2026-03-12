@@ -1,0 +1,154 @@
+/* web app common styles */
+body {
+  padding: 0;
+  margin: 0;
+  background: #fafafa;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hidden {
+  display: none;
+}
+
+p {
+  padding-top: 1rem;
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+/* header and navbar styles */
+#header {
+  background-color: #012a4a;
+  color: #fff;
+  margin: 0;
+  padding: 0.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+#logo {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+.logo-icon {
+  width: 3rem;
+}
+
+#nav-bar {
+  display: flex;
+}
+
+.burger-bar {
+  display: none;
+}
+
+.link-text {
+  text-decoration: none;
+  color: #fff;
+}
+
+.nav-bar-item {
+  padding: 1rem;
+  font-size: 1.2rem;
+}
+
+.button {
+  background: #012a4a;
+  border-radius: 0.4rem;
+  padding: 1.25rem;
+  border: none;
+  cursor: pointer;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 1.4rem;
+}
+
+.button:hover {
+  background: #012a4a;
+  border: #fff solid 2px;
+  color: #fff;
+}
+
+#footer {
+  background-color: #012a4a;
+  padding: 0.75rem 0;
+  text-align: center;
+  margin-top: auto;
+}
+
+.footer-text {
+  color: #fff;
+  font-size: 1.5rem;
+}
+.invalid {
+  border: 1px solid red;
+}
+
+.error-message {
+  font-weight: 900;
+  color: red;
+  font-size: 0.7rem;
+  padding: 1rem 1rem;
+}
+
+/* media queries tablet */
+@media only screen and (max-width: 600px) {
+  .nav-bar-item {
+    font-size: 1rem;
+  }
+}
+/* media queries mobile */
+@media only screen and (max-width: 425px) {
+  #header {
+    padding: 0;
+    display: inline-block;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  #logo {
+    padding: 1rem;
+  }
+
+  .nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .burger-bar {
+    display: block;
+    padding: 1rem 2rem;
+  }
+
+  .burger-bar-menu-button {
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: #012a4a;
+  }
+
+  .burger-bar-menu-icon {
+    width: 1.5rem;
+    display: block;
+  }
+
+  #nav-bar {
+    display: none;
+    background: #fafafa;
+  }
+
+  .nav-bar-item {
+    display: block;
+    color: #012a4a;
+  }
+}

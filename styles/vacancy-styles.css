@@ -1,0 +1,84 @@
+/* vacancy page styles */
+main {
+  padding: 2rem;
+}
+
+h3 p {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.hidden {
+  display: none;
+}
+
+/* vacacy search form styles */
+#vacancy-form-section {
+  padding: 1rem;
+  border-radius: 0.4rem;
+  border: 1px solid #012a4a;
+  margin-bottom: 2rem;
+}
+
+#vacancy-form {
+  display: flex;
+  gap: 2rem;
+}
+
+#vacancy-form-input {
+  width: 90%;
+  border-radius: 0.4rem;
+  border: 1px solid #012a4a;
+  font-size: 1rem;
+  padding: 1rem;
+}
+
+.vacancy-form-text {
+  padding-top: 0;
+  margin-bottom: 1rem;
+}
+
+.vacancy-form-submit {
+  font-size: 1rem;
+  padding: 0.75rem;
+}
+/* results styles */
+
+#results-section {
+  padding: 1rem;
+  border: 1px solid #012a4a;
+  border-radius: 0.4rem;
+}
+
+ul {
+  padding: 0 !important;
+}
+
+.result-list-item {
+  border: 1px solid #012a4a;
+  padding: 1rem;
+  border-radius: 0.4rem;
+}
+.result-list-item a {
+  text-decoration: none;
+}
+
+.company-link-text {
+  font-size: 0.95rem;
+  color: black;
+}
+
+.general-info-text {
+  margin-bottom: 0;
+}
+
+.general-info-sub-heading {
+  font-weight: 900;
+}
+
+/* media queries mobile */
+@media only screen and (max-width: 425px) {
+  .result-list-item {
+    overflow: scroll;
+  }
+}

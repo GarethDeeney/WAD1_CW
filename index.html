@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head Section -->
+  <head>
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Job search homepage">
+
+    <link rel="stylesheet" href="./styles/common-styles.css">
+    <link rel="stylesheet" href="./styles/homepage-styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@500;900&display=swap"
+      rel="stylesheet"
+    >
+
+    <title>Job-Search</title>
+  </head>
+
+  <!-- Body -->
+  <body>
+    <!-- Header & nav bar -->
+    <header id="header">
+      <div class="nav-bar">
+        <div id="logo">
+          <img
+            class="logo-icon"
+            src="./styles/images/suitcase.png"
+            alt="suitcase icon"
+          >
+          <h1 class="logo-text">Job Search</h1>
+        </div>
+
+        <div class="burger-bar">
+          <button class="burger-bar-menu-button">
+            <img
+              src="./styles/images/menu.png"
+              alt="menu button"
+              class="burger-bar-menu-icon"
+            >
+          </button>
+        </div>
+      </div>
+
+      <nav id="nav-bar">
+        <a class="nav-bar-item link-text" href="./pay.html"
+          >Pay Calculator</a
+        >
+        <a class="nav-bar-item link-text" href="./vacancy.html">Vacancies</a>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+      <!-- Intial Landing page section -->
+      <section class="landing-page-section">
+        <div class="landing-page-info">
+          <div class="landing-page-text-div">
+            <h2 class="landing-page-image-text">Find your new career today!</h2>
+            <button
+              id="navigate-btn"
+              type="submit"
+              class="landing-page-image-button search-button button link-text-btn"
+            >
+              Search Vacancies
+            </button>
+          </div>
+
+          <img
+            class="landing-page-image"
+            src="./styles/images/recruitment-image.png"
+            alt="stock office image"
+          >
+        </div>
+      </section>
+<!-- info section -->
+      <section id="info-section">
+        <div class="info-section-text">
+          <h2>Who We Work With</h2>
+          <p>We have many companies advertising jobs daily on our app</p>
+        </div>
+      <!-- info images -->
+        <div class="info-section-images">
+          <img
+            src="./styles/images/scottish-government-logo-1AEFB4CBA0-seeklogo.com.png"
+            alt="Scottish Government Logo"
+            class="info-img"
+          >
+          <img
+            src="./styles/images/logo-twitter-png-5860.png"
+            alt="Twitter Logo"
+            class="info-img"
+          >
+          <img
+            src="./styles/images/amazon-png-logo-vector-6701.png"
+            alt="Amazon Logo"
+            class="info-img"
+          >
+          <img
+            src="./styles/images/facebook-icons-6942.png"
+            alt="Facebook Logo"
+            class="info-img"
+          >
+          <img
+            src="./styles/images/netflix-logo-png-2616.png"
+            alt="Netflix Logo"
+            class="info-img"
+          >
+          <img
+            src="./styles/images/google-logo-history-png-2598.png"
+            alt="Google Logo"
+            class="info-img"
+          >
+        </div>
+      </section>
+
+      <div class="info-section-layout">
+        <div class="info-section-group">
+          <img src="./styles/images/accounting.png" alt="Payment Calculator Icon" >
+          <p>Use our payment calculator to view your salary breakdown</p>
+        </div>
+        <div class="info-section-group">
+          <img src="./styles/images/search.png" alt="Search Icon" >
+          <p>
+            Using our vacancy search you can find current job listings
+            throughout Scotland.
+          </p>
+        </div>
+      </div>
+    </main>
+    <!-- footer -->
+    <footer id="footer">
+      <p class="footer-text">Job Search Ltd.</p>
+    </footer>
+
+    <script src="./js/nav-bar.js"></script>
+    <script src="./js/homepage.js"></script>
+  </body>
+</html>

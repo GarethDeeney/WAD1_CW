@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head Section -->
+  <head>
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <meta name="description" content="Use the vacancy search to check for any new listings">
+
+
+    <link rel="stylesheet" href="./styles/common-styles.css" >
+    <link rel="stylesheet" href="./styles/vacancy-styles.css" >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" >
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@500;900&display=swap"
+      rel="stylesheet"
+    >
+
+    <title>Vacancies</title>
+  </head>
+  <!-- Body -->
+  <body id="body" onload="fetchAPI()">
+    <!-- Header & nav bar -->
+    <header id="header">
+      <div class="nav-bar">
+        <div id="logo">
+          <img class="logo-icon" src="./styles/images/suitcase.png" alt="suitcase icon" >
+          <h1 class="logo-text">Job Search</h1>
+        </div>
+
+        <div class="burger-bar">
+          <button class="burger-bar-menu-button">
+            <img
+              src="./styles/images/menu.png"
+              alt="menu button"
+              class="burger-bar-menu-icon"
+            >
+          </button>
+        </div>
+      </div>
+
+      <nav id="nav-bar">
+        <a class="nav-bar-item link-text" href="./index.html">Home</a>
+        <a class="nav-bar-item link-text" href="./pay.html"
+          >Pay Calculator</a
+        >
+      </nav>
+    </header>
+<!-- Main -->
+    <main>
+      <!-- vacancy form section -->
+      <section id="vacancy-form-section">
+        <h2>Vacancies</h2>
+        <p class="vacancy-form-text">
+          Search for current vacancies throughout Scotland.
+        </p>
+        <form id="vacancy-form">
+          <input type="text" id="vacancy-form-input" >
+          <input
+            class="button link-text vacancy-form-submit"
+            type="submit"
+            value="Search"
+          >
+        </form>
+        <p class="error-message"></p>
+      </section>
+
+      <!-- form submit results section -->
+      <section id="results-section">
+        <h3>Current Vacancies</h3>
+      </section>
+    </main>
+<!-- footer -->
+    <footer id="footer">
+      <p class="footer-text">Job Search Ltd.</p>
+    </footer>
+
+    <script src="./js/vacancy.js"></script>
+    <script src="./js/nav-bar.js"></script>
+
+  </body>
+</html>

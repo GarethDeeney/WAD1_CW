@@ -1,0 +1,117 @@
+/* Calculator layout styles */
+h3 {
+  margin: 1.5rem 0 0;
+}
+
+.calculator-section-text {
+  padding: 1rem;
+}
+
+/* form styles */
+#pay-calculator-form {
+  padding: 1rem;
+}
+
+.pay-calculator-form-fieldset {
+  display: flex;
+  padding: 1.5rem;
+  justify-content: space-evenly;
+  align-items: center;
+  border-radius: 0.4rem;
+}
+
+.user-input-group {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+#pay-calculator-form .form-control {
+  padding: 0.5rem;
+  margin: 1rem;
+  width: 9rem;
+}
+
+#pay-calculator-form .button {
+  font-size: 1rem;
+}
+
+.payment-button {
+  width: 10rem;
+  font-size: 1rem;
+}
+
+/* results styles */
+
+.results-section {
+  border: 1px solid #012a4a;
+  padding: 1rem;
+  border-radius: 0.4rem;
+  margin: auto;
+}
+
+.results-section-item {
+  padding: 1rem;
+  border: 1px solid #012a4a;
+  border-radius: 0.4rem;
+  margin: 1rem 0;
+  box-shadow: 3px 5px 4px #c1c1c1;
+}
+
+/* media queries tablet */
+@media only screen and (max-width: 850px) {
+  .pay-calculator-form-fieldset {
+    width: auto;
+  }
+  .results-section {
+    width: auto;
+    margin: 0.5rem;
+  }
+
+  #pay-calculator-form .form-control {
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  #calculator-section {
+    text-align: center;
+  }
+
+  #pay-calculator-form {
+    display: inherit;
+  }
+
+  .pay-calculator-form-fieldset {
+    width: auto;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .user-input-group {
+    display: flex;
+    flex-direction:column;
+    gap: 0;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+
+  select {
+    width: calc(100% + 1.25rem) !important;
+  }
+
+  .input-control-container {
+    gap: 0.5rem;
+  }
+
+  .results-section {
+    width: auto;
+    margin: 1rem;
+  }
+}
+
+/* media queries moble */
+
+@media only screen and (max-width: 425px) {
+}
